@@ -4,7 +4,16 @@
   </div>
 </template>
 
-<script setup lang="ts"></script>
+<script setup lang="ts">
+
+import type { CreamerType } from "../stores/beverage";
+
+  type Props = {
+    creamer: CreamerType;
+  };
+  defineProps<Props>();
+
+</script>
 <style lang="scss" scoped>
 .froth {
   overflow: visible;
